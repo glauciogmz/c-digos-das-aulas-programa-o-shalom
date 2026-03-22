@@ -1,0 +1,13 @@
+preco_unitario=100
+desconto_5=10
+desconto_10=20
+print("quantas unidades?")
+unidade=int(input("digite a quantidade:"))
+if unidade >=10:
+    valortotal= (preco_unitario * unidade) * (desconto_10 / 100)
+    print (f"o valor total a ser pago é: {valortotal}")
+elif unidade >=5:
+    valortotal= (preco_unitario * unidade) * (desconto_5 / 100)
+    print (f"o valor total a ser pago é: {valortotal}")
+else:
+    print("inexistente")
