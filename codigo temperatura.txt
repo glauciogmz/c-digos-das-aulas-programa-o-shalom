@@ -1,0 +1,8 @@
+print("Olá, tudo bem? Como está o clima hoje?")
+temperatura = float(input("Digite a temperatura de hoje:"))
+if temperatura >=30:
+    print("o resfriamento do sistema foi ativado")
+elif temperatura >=22:
+    print("O ventilador será ligado para manter a \n temperatura estável")
+else:
+    print("O resfriamento será desligado para poupar a energia")
